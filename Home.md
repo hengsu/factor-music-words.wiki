@@ -19,3 +19,8 @@
 - [[入門：書き出しとノート|12-書き出しとノート]]
 - [[入門：Space で作る|13-Space-で作る]]
 - [[深部：この本のグラフ|14-この本のグラフ]]
+
+
+## 読書・リンク
+
+- 音楽理論の背景: [Open Music Theory Version 2 (OMT2)](https://viva.pressbooks.pub/openmusictheorycopy/about/) — ローマ数字分析・形式・和声の用語の参照先
